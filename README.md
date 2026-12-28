@@ -15,11 +15,11 @@ Lightweight screen annotation overlay for Linux GNOME built with Rust, GTK4, and
 
 ### Option 1: Install via APT (Cloudsmith)
 
-    curl -1sLf 'https://cloudsmith.iotezzaigha/screen-draw/setup.deb.sh' | sudo -E bash
+    curl -1sLf 'https://dl.cloudsmith.io/public/tezzaigha/screen-draw/setup.deb.sh' | sudo -E bash
     sudo apt install rust-screen-draw
 
 ### Option 2: Manual .deb Download
-Download the latest .deb file from the [Releases](https://github.comtezzaigh4/rust-screen-draw/releases) page, then run:
+Download the latest .deb file from the [Releases](https://github.com/tezzaigh4/rust-screen-draw/releases) page, then run:
 
     sudo apt install ./rust-screen-draw_0.1.0-1_amd64.deb
 
