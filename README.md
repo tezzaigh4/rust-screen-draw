@@ -8,9 +8,10 @@ Lightweight screen annotation overlay for Linux GNOME built with Rust, GTK4, and
 
 ![Rust Screen Draw Preview 2](https://github.com/user-attachments/assets/3884d372-60fb-4c89-9ef6-f962762b97bd)
 
-## Features (v0.2.0)
+## Features (v0.3.0)
 - **100% Transparent Overlay** + Whiteboard & Blackboard toggle (`B`)
 - **Drawing & Highlighter Tools**: Freehand (`F`), Translucent Highlighter/Stabilo (`S`), Arrow (`A`), Rectangle (`R`), Circle (`O`), Straight Line (`L`)
+- **Presentation Tools**: Text Tool (`X`), Auto Step Badges (`N`), & Fading Laser Pointer (`P`)
 - **Partial Eraser (`E`)**: Erase specific parts of strokes cleanly without clearing the whole screen
 - **Click-Through Mode (`T`)**: Leave annotations on screen while clicking apps underneath (press `Super + D` to resume drawing)
 - **Hold `Shift`**: Snap lines/angles and auto-shape freehand circles/squares
@@ -27,7 +28,7 @@ Lightweight screen annotation overlay for Linux GNOME built with Rust, GTK4, and
 ### Option 2: Manual .deb Download
 Download the latest `.deb` file from the [Releases](https://github.com/tezzaigh4/rust-screen-draw/releases) page, then run:
 
-    sudo apt install ./rust-screen-draw_0.2.0-1_amd64.deb
+    sudo apt install ./rust-screen-draw_0.3.0-1_amd64.deb
 
 ## Usage
 Press **Super + D** anytime to start drawing on your screen, press **H** to toggle the toolbar, and press **?** inside the app for the full shortcut list.
