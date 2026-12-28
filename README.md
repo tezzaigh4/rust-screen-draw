@@ -4,6 +4,10 @@ Lightweight screen annotation overlay for Linux GNOME built with Rust, GTK4, and
 
 **Coder by tezzaigha**
 
+![Rust Screen Draw Preview 1](https://github.com/user-attachments/assets/ee93f039-6df3-4e2f-9297-a72a96c34202)
+
+![Rust Screen Draw Preview 2](https://github.com/user-attachments/assets/3884d372-60fb-4c89-9ef6-f962762b97bd)
+
 ## Features
 - 100% Transparent Overlay + Whiteboard & Blackboard toggle (B)
 - Drawing Tools: Freehand (F), Arrow (A), Rectangle (R), Circle (O), Straight Line (L)
