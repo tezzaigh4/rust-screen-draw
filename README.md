@@ -17,6 +17,7 @@ Lightweight screen annotation overlay for Linux GNOME built with Rust, GTK4, and
 - **Hold `Shift`**: Snap lines/angles and auto-shape freehand circles/squares
 - **Bilingual UI**: Instant switch between Indonesian & English (`G`)
 - **Auto Global Shortcut**: Automatically binds `Super + D` on GNOME upon installation
+- **Show Toolbar** (press `?`) 
 
 ## Installation (Debian / Ubuntu)
 
